@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 python -m torch.distributed.launch --nproc_per_node=1 --master_port 29502 train.py -c ./conf/cifar100/4_384_300E_t4.yml --model sdt --spike-mode lif
