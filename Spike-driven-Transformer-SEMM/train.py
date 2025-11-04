@@ -26,7 +26,7 @@ from timm.data import (
 )
 from timm.models import create_model, safe_model_name, resume_checkpoint, load_checkpoint, \
     model_parameters
-from timm.layers import convert_splitbn_model, convert_sync_batchnorm, set_fast_norm
+from timm.models.layers import convert_splitbn_model, convert_sync_batchnorm, set_fast_norm
 from timm.models.helpers import clean_state_dict
 from timm.utils import *
 from timm.loss import (
